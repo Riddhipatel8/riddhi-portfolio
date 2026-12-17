@@ -38,3 +38,7 @@ body {
   background: var(--bg);
   color: var(--fg);
 }
+
+html {
+  scroll-behavior: smooth;
+}

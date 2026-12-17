@@ -1,3 +1,5 @@
+import About from "@/components/About";
+import Experience from "@/components/Experience";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 export default function Home() {
@@ -7,6 +9,8 @@ export default function Home() {
       </div>
       <Navbar />
       <Hero />
+      <About />
+      <Experience />
     </main>
   );
 }
