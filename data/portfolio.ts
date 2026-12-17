@@ -1,3 +1,5 @@
+import { Bot, Sparkles, Eye, Brain, Server, Database, Cloud, type LucideIcon } from "lucide-react";
+
 export const profile = {
   name: "Riddhi Patel",
   role: "AI/ML Engineer",
@@ -69,4 +71,66 @@ export const projects: Project[] = [
   },
   // TODO: Invoice Intelligence (Vision), AskYourDoq (RAG),
   //       Aaria (Agents & GenAI), Brain Tumor Detection (Vision)
+];
+
+export const skills: { title: string; icon: LucideIcon; items: string[] }[] = [
+  {
+    title: "Generative AI & Agents",
+    icon: Bot,
+    items: ["LangChain", "LangGraph", "AutoGen", "CrewAI", "LlamaIndex", "RAG", "Function Calling", "Prompt Engineering", "MCP"],
+  },
+  {
+    title: "LLM Providers",
+    icon: Sparkles,
+    items: ["OpenAI", "Azure OpenAI", "Gemini", "Claude", "Groq", "Together AI", "Hugging Face", "Deepgram"],
+  },
+  {
+    title: "Vision & Multimodal",
+    icon: Eye,
+    items: ["VLMs", "Document Intelligence", "OCR (PaddleOCR, docTR)", "YOLOX", "OpenCV"],
+  },
+  {
+    title: "Core ML & NLP",
+    icon: Brain,
+    items: ["PyTorch", "TensorFlow", "Scikit-learn", "NLP", "Embeddings", "Semantic Search"],
+  },
+  {
+    title: "Backend & APIs",
+    icon: Server,
+    items: ["Python", "FastAPI", "Flask", "REST APIs", "Pydantic", "PyTest"],
+  },
+  {
+    title: "Databases",
+    icon: Database,
+    items: ["PostgreSQL", "pgvector", "SQL Server", "MongoDB", "ChromaDB", "FAISS"],
+  },
+  {
+    title: "Cloud & MLOps",
+    icon: Cloud,
+    items: ["Azure AI Foundry", "Azure ML", "Azure Data Factory", "GCP", "Git", "Copilot Studio"],
+  },
+];
+
+export const certifications = [
+  {
+    name: "Azure AI Engineer Associate",
+    issuer: "Microsoft",
+    validTill: "Jul 2027",
+    link: "", // Microsoft Learn ka verify link
+  },
+  {
+    name: "SQL AI Developer Associate",
+    issuer: "Microsoft",
+    validTill: "Jul 2027",
+    link: "",
+  },
+];
+
+export const learning = [
+  {
+    name: "AI & Machine Learning Program",
+    issuer: "Scaler",
+    expected: "Month Year", // kab tak complete hoga
+    focus: ["Classical ML", "Deep Learning", "MLOps"],
+  },
 ];
