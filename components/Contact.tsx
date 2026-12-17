@@ -16,10 +16,28 @@ export default function Contact() {
             inbox is open!
           </p>
 
-          {/* TODO: 3 links (email, LinkedIn, GitHub), ek ke neeche ek
-              - email ka href: `mailto:${profile.email}`
-              - har link: icon + text, "flex items-center gap-3 text-muted hover:text-accent"
-              - wrapper: "mt-8 space-y-4" */}
+          <div className="mt-8 space-y-4">
+            <a
+              href={`mailto:${profile.email}`}
+              className="flex items-center gap-3 text-muted hover:text-accent transition-colors"
+            >
+              <Mail size={20} /> {profile.email}
+            </a>
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              className="flex items-center gap-3 text-muted hover:text-accent transition-colors"
+            >
+              <FaLinkedin size={20} /> LinkedIn
+            </a>
+            <a
+              href={profile.github}
+              target="_blank"
+              className="flex items-center gap-3 text-muted hover:text-accent transition-colors"
+            >
+              <FaGithub size={20} /> GitHub
+            </a>
+          </div>
         </div>
 
         <ContactForm />

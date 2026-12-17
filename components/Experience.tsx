@@ -10,10 +10,18 @@ export default function Experience() {
             {/* Timeline dot */}
             <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-accent" />
 
-            {/* TODO: role (bold), company + location (text-accent), period (text-muted, chhota) */}
+            <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 className="text-lg font-semibold">{job.role}</h3>
+              <span className="text-sm font-mono text-muted">{job.period}</span>
+            </div>
+            <p className="text-accent">
+              {job.company} · {job.location}
+            </p>
 
             <ul className="mt-3 space-y-2 text-muted list-disc pl-5">
-              {/* TODO: job.points ko map karke <li> banao */}
+              {job.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
             </ul>
           </div>
         ))}

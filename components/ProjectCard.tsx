@@ -17,7 +17,11 @@ export default function ProjectCard({ project }: { project: Project }) {
                 <FaGithub size={18} />
             </a>
           )}
-          {/* TODO: demo link (ExternalLink icon), github jaisa hi */}
+          {project.demo && (
+            <a href={project.demo} target="_blank" aria-label="Live demo" className="hover:text-foreground">
+              <ExternalLink size={18} />
+            </a>
+          )}
         </div>
       </div>
 
@@ -25,10 +29,21 @@ export default function ProjectCard({ project }: { project: Project }) {
       <p className="text-sm text-muted">{project.subtitle}</p>
       <p className="mt-4 text-sm">{project.problem}</p>
 
-      {/* TODO: highlights ki list (text-sm text-muted, list-disc) */}
+      <ul className="mt-4 space-y-1.5 text-sm text-muted list-disc pl-5">
+        {project.highlights.map((point) => (
+          <li key={point}>{point}</li>
+        ))}
+      </ul>
 
-      {/* TODO: metrics badges, SIRF tab dikhao jab metrics.length > 0
-          hint: text-xs px-2 py-1 rounded-md bg-accent/10 text-accent */}
+      {project.metrics.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          {project.metrics.map((metric) => (
+            <span key={metric} className="text-xs px-2 py-1 rounded-md bg-accent/10 text-accent">
+              {metric}
+            </span>
+          ))}
+        </div>
+      )}
 
       {/* Tech stack tags (mt-auto se ye hamesha card ke neeche rahenge) */}
       <div className="mt-auto pt-6 flex flex-wrap gap-2">
